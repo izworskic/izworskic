@@ -1,32 +1,14 @@
 # Chris Izworski
 
-I build public data tools in Bay City, Michigan. I work in 911 technology at Prepared and previously directed dispatch centers in Bay County and Saginaw County. Most of my projects start with a question I can ask on the shore of Saginaw Bay.
+I live on Saginaw Bay, grow vegetables at [Freighter View Farms](https://freighterviewfarms.com/about/) and photograph the birds and ships that pass the garden. I built [Michigan Birding Report](https://michiganbirdingreport.com/chris-izworski) and [Michigan Trout Report](https://michigantroutreport.com/chris-izworski/) to help decide where to spend a morning outdoors.
 
-[Engineering notes](https://izworskic.github.io/) · [Michigan 911 work](https://izworskic.github.io/911/) · [About me](https://chrisizworski.com/chris-izworski/) · [LinkedIn](https://www.linkedin.com/in/chris-izworski-15294510)
+[Engineering notes](https://izworskic.github.io/) · [About me](https://chrisizworski.com/chris-izworski/) · [LinkedIn](https://www.linkedin.com/in/chris-izworski-15294510)
 
-## Try a 911 call review in Python
+## Try the Saginaw Bay Field Notebook
 
-A call ends without a transfer. Did the caller get the right answer, hang up or leave us with too little information to tell?
+Pick two photos of the same spot. Line up a tree or fence post, slide between visits and write down what changed. The browser reads your photos locally. You can print the result or take a text note back into the field.
 
-Download [review.py](https://github.com/izworskic/911-ai-resources/blob/main/review.py) and run this in the same directory with Python 3.9 or later. The 100 non-emergency calls are fictional. No packages, recordings or caller details are needed.
-
-```sh
-python3 review.py outcomes --total 100 --completed 40 --transferred 40 --disconnected 12 --unknown 8
-```
-
-The output shows **60 calls with no confirmed handoff and 40 confirmed completions**. The difference is 12 early disconnects and 8 unknown outcomes. A transfer can be exactly what a caller needed.
-
-[Check the counting rules](https://github.com/izworskic/911-ai-resources#1-how-many-callers-completed-a-task-without-a-handoff) · [See what changes after a second review](https://izworskic.github.io/911/#call-review)
-
-## What did the caller need?
-
-In 2025, Saginaw County reported more calls to 911 than Bay County. Bay reported more calls on its administrative lines. The line tells you where the call arrived. It leaves out the reason someone picked up the phone.
-
-[Compare Michigan 911 call volumes](https://izworskic.github.io/911/michigan-calls/) · [Download the 141 rows](https://izworskic.github.io/911/michigan-calls/michigan-911-2025.csv) · [Check the totals in Python](https://github.com/izworskic/911-ai-resources)
-
-[![Michigan dispatch calls in 2025. Administrative lines accounted for 58.9% in Bay County and 29.1% in Saginaw County.](https://izworskic.github.io/911/michigan-calls/michigan-911-call-mix.png)](https://izworskic.github.io/911/michigan-calls/#numbers)
-
-*Chart by Chris Izworski. Source data from the Michigan State 911 Committee’s [annual report, Appendix A](https://www.michigan.gov/msp/-/media/Project/Websites/msp/911/About-SNC-Page/Annual-Reports/2026-Annual-Report-to-the-Michigan-Legislature.pdf#page=21). Texts are counted separately.*
+[Open the notebook](https://izworskic.github.io/saginaw-bay/notebook/) · [See how the photo comparison works](https://github.com/izworskic/izworskic.github.io/blob/main/saginaw-bay/notebook/notebook.js)
 
 ## What can you tell from the shore?
 
@@ -74,3 +56,31 @@ In [Great Lakes Levels](https://greatlakeslevels.org/chris-izworski), I keep the
 At [Freighter View Farms](https://freighterviewfarms.com/about/) I grow heirloom tomatoes, save seed and photograph the garden. The [garden album](https://freighterviewfarms.com/photography/) follows a growing season. The [complete photo journal](https://chrisizworski.com/chris-izworski-photos/) includes the ships and birds beyond the beds.
 
 [Professional writing](https://medium.com/@izworski) · [Talks and reporting](https://izworskic.github.io/911/) · [Project directory](https://chrisizworski.com/chris-izworski-works/) · [ORCID](https://orcid.org/0009-0002-7268-6083) · [YouTube](https://www.youtube.com/@izworskic)
+
+## Public safety work
+
+I work in 911 technology at Prepared and previously directed dispatch centers in Bay County and Saginaw County. My [Michigan 911 work](https://izworskic.github.io/911/) includes the examples below.
+
+## Try a 911 call review in Python
+
+A call ends without a transfer. Did the caller get the right answer, hang up or leave us with too little information to tell?
+
+Download [review.py](https://github.com/izworskic/911-ai-resources/blob/main/review.py) and run this in the same directory with Python 3.9 or later. The 100 non-emergency calls are fictional. No packages, recordings or caller details are needed.
+
+```sh
+python3 review.py outcomes --total 100 --completed 40 --transferred 40 --disconnected 12 --unknown 8
+```
+
+The output shows **60 calls with no confirmed handoff and 40 confirmed completions**. The difference is 12 early disconnects and 8 unknown outcomes. A transfer can be exactly what a caller needed.
+
+[Check the counting rules](https://github.com/izworskic/911-ai-resources#1-how-many-callers-completed-a-task-without-a-handoff) · [See what changes after a second review](https://izworskic.github.io/911/#call-review)
+
+## What did the caller need?
+
+In 2025, Saginaw County reported more calls to 911 than Bay County. Bay reported more calls on its administrative lines. The line tells you where the call arrived. It leaves out the reason someone picked up the phone.
+
+[Compare Michigan 911 call volumes](https://izworskic.github.io/911/michigan-calls/) · [Download the 141 rows](https://izworskic.github.io/911/michigan-calls/michigan-911-2025.csv) · [Check the totals in Python](https://github.com/izworskic/911-ai-resources)
+
+[![Michigan dispatch calls in 2025. Administrative lines accounted for 58.9% in Bay County and 29.1% in Saginaw County.](https://izworskic.github.io/911/michigan-calls/michigan-911-call-mix.png)](https://izworskic.github.io/911/michigan-calls/#numbers)
+
+*Chart by Chris Izworski. Source data from the Michigan State 911 Committee’s [annual report, Appendix A](https://www.michigan.gov/msp/-/media/Project/Websites/msp/911/About-SNC-Page/Annual-Reports/2026-Annual-Report-to-the-Michigan-Legislature.pdf#page=21). Texts are counted separately.*
