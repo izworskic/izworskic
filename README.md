@@ -4,6 +4,20 @@ I build public data tools in Bay City, Michigan. I work in 911 technology at Pre
 
 [Engineering notes](https://izworskic.github.io/) · [Michigan 911 work](https://izworskic.github.io/911/) · [About me](https://chrisizworski.com/chris-izworski/) · [LinkedIn](https://www.linkedin.com/in/chris-izworski-15294510)
 
+## Try a 911 call review in Python
+
+A call ends without a transfer. Did the caller get the right answer, hang up or leave us with too little information to tell?
+
+Download [review.py](https://github.com/izworskic/911-ai-resources/blob/main/review.py) and run this in the same directory with Python 3.9 or later. The 100 non-emergency calls are fictional. No packages, recordings or caller details are needed.
+
+```sh
+python3 review.py outcomes --total 100 --completed 40 --transferred 40 --disconnected 12 --unknown 8
+```
+
+The output shows **60 calls with no confirmed handoff and 40 confirmed completions**. The difference is 12 early disconnects and 8 unknown outcomes. A transfer can be exactly what a caller needed.
+
+[Check the counting rules](https://github.com/izworskic/911-ai-resources#1-how-many-callers-completed-a-task-without-a-handoff) · [See what changes after a second review](https://izworskic.github.io/911/#call-review)
+
 ## What did the caller need?
 
 In 2025, Saginaw County reported more calls to 911 than Bay County. Bay reported more calls on its administrative lines. The line tells you where the call arrived. It leaves out the reason someone picked up the phone.
@@ -13,8 +27,6 @@ In 2025, Saginaw County reported more calls to 911 than Bay County. Bay reported
 [![Michigan dispatch calls in 2025. Administrative lines accounted for 58.9% in Bay County and 29.1% in Saginaw County.](https://izworskic.github.io/911/michigan-calls/michigan-911-call-mix.png)](https://izworskic.github.io/911/michigan-calls/#numbers)
 
 *Chart by Chris Izworski. Source data from the Michigan State 911 Committee’s [annual report, Appendix A](https://www.michigan.gov/msp/-/media/Project/Websites/msp/911/About-SNC-Page/Annual-Reports/2026-Annual-Report-to-the-Michigan-Legislature.pdf#page=21). Texts are counted separately.*
-
-The [call review exercise](https://github.com/izworskic/911-ai-resources/blob/main/review.py) starts with a fictional 100 calls. If 40 reached a person, how many of the other 60 actually got an answer? The example keeps disconnected calls and unknown outcomes visible.
 
 ## What can you tell from the shore?
 
