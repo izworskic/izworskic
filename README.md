@@ -4,6 +4,18 @@ I build public data tools in Bay City, Michigan. I work in 911 technology at Pre
 
 [Engineering notes](https://izworskic.github.io/) · [Michigan 911 work](https://izworskic.github.io/911/) · [About me](https://chrisizworski.com/chris-izworski/) · [LinkedIn](https://www.linkedin.com/in/chris-izworski-15294510)
 
+## What did the caller need?
+
+In 2025, Saginaw County reported more calls to 911 than Bay County. Bay reported more calls on its administrative lines. The line tells you where the call arrived. It leaves out the reason someone picked up the phone.
+
+[Compare Michigan 911 call volumes](https://izworskic.github.io/911/michigan-calls/) · [Download the 141 rows](https://izworskic.github.io/911/michigan-calls/michigan-911-2025.csv) · [Check the totals in Python](https://github.com/izworskic/911-ai-resources)
+
+[![Michigan dispatch calls in 2025. Administrative lines accounted for 58.9% in Bay County and 29.1% in Saginaw County.](https://izworskic.github.io/911/michigan-calls/michigan-911-call-mix.png)](https://izworskic.github.io/911/michigan-calls/#numbers)
+
+*Chart by Chris Izworski. Source data from the Michigan State 911 Committee’s [annual report, Appendix A](https://www.michigan.gov/msp/-/media/Project/Websites/msp/911/About-SNC-Page/Annual-Reports/2026-Annual-Report-to-the-Michigan-Legislature.pdf#page=21). Texts are counted separately.*
+
+The [call review exercise](https://github.com/izworskic/911-ai-resources/blob/main/review.py) starts with a fictional 100 calls. If 40 reached a person, how many of the other 60 actually got an answer? The example keeps disconnected calls and unknown outcomes visible.
+
 ## What can you tell from the shore?
 
 [![A freighter under a pink sky, with birds on Saginaw Bay near shore](https://chrisizworski.com/assets/garden/chris-izworski-garden-photograph.jpg)](https://chrisizworski.com/chris-izworski-photos/#frame-100)
