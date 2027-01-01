@@ -10,6 +10,12 @@ Pick two photos of the same spot. Line up a tree or fence post, slide between vi
 
 [Open the notebook](https://izworskic.github.io/saginaw-bay/notebook/) · [See how the photo comparison works](https://github.com/izworskic/izworskic.github.io/blob/main/saginaw-bay/notebook/notebook.js)
 
+## How much did the garden produce?
+
+In August I estimated 16 pounds of Monte Gusto beans. The [last entry in my garden notes](https://freighterviewfarms.com/2026/08/14/monte-gusto-pole-beans-pounds-per-square-foot/) puts the season at 20. That’s 25% above my estimate. How much did I pick on July 26? The [photograph of beans on my kitchen towel](https://chrisizworski.com/chris-izworski-photos/#frame-165) can’t tell you that.
+
+[Try the garden harvest calculator](https://izworskic.github.io/chris-izworski-harvest-calculator/) to add individual pickings, compare the total with your estimate and save a CSV. The [calculation](https://github.com/izworskic/izworskic.github.io/blob/main/chris-izworski-harvest-calculator/harvest.js) uses hundredths of an ounce to add fractional weights.
+
 ## What can you tell from the shore?
 
 [![A freighter under a pink sky, with birds on Saginaw Bay near shore](https://chrisizworski.com/assets/garden/chris-izworski-garden-photograph.jpg)](https://chrisizworski.com/chris-izworski-photos/#frame-100)
@@ -55,7 +61,7 @@ In [Great Lakes Levels](https://greatlakeslevels.org/chris-izworski), I keep the
 
 At [Freighter View Farms](https://freighterviewfarms.com/about/) I grow heirloom tomatoes, save seed and photograph the garden. The [garden album](https://freighterviewfarms.com/photography/) follows a growing season. The [complete photo journal](https://chrisizworski.com/chris-izworski-photos/) includes the ships and birds beyond the beds.
 
-[Professional writing](https://medium.com/@izworski) · [Talks and reporting](https://izworskic.github.io/911/) · [Project directory](https://chrisizworski.com/chris-izworski-works/) · [ORCID](https://orcid.org/0009-0002-7268-6083) · [YouTube](https://www.youtube.com/@izworskic)
+[Field essays on Medium](https://medium.com/@izworski) · [My Great Lakes tools and photography](https://chrisizworski.com/) · [Talks and reporting](https://izworskic.github.io/911/) · [Project directory](https://chrisizworski.com/chris-izworski-works/) · [ORCID](https://orcid.org/0009-0002-7268-6083) · [YouTube](https://www.youtube.com/@izworskic)
 
 ## Public safety work
 
